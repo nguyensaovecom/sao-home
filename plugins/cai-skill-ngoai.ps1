@@ -1,5 +1,5 @@
 ﻿# Cai skill ngoai o cap user de moi phien Claude Code deu dung duoc.
-# Chay: powershell -ExecutionPolicy Bypass -File "D:\Hop do nghe Claude\sao-home\plugins\cai-skill-ngoai.ps1"
+# Chay tu thu muc sao-home: powershell -ExecutionPolicy Bypass -File .\plugins\cai-skill-ngoai.ps1
 # Them skill moi: them 1 dong vao $plugins hoac $skills, cap nhat plugins/README.md.
 
 $plugins = @(
