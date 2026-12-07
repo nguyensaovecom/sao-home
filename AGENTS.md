@@ -20,10 +20,14 @@ Mỗi repo có `skills/<tên>/SKILL.md` và `kien-thuc/`. Đọc README của re
 - skill-video (dựng lại video mẫu, ghép mặt và đổi vật, phim ngắn từ truyện): D:\Hộp đồ nghề Claude\skill-video. Clone từ https://github.com/nguyensaovecom/skill-video nếu thiếu.
 - skill-nghien-cuu-ads-giao-dien (nghiên cứu, Ads, hệ thiết kế giao diện): D:\Hộp đồ nghề Claude\skill-nghien-cuu-ads-giao-dien. Clone từ https://github.com/nguyensaovecom/skill-nghien-cuu-ads-giao-dien nếu thiếu.
 
+## Skill ngoài
+Cài ở cấp user, dùng được từ mọi repo. Danh sách và cách cài: `plugins/README.md`. Máy mới chạy `plugins/cai-skill-ngoai.ps1`.
+
 ## Repo dự án
 Đọc CLAUDE.md và HANDOFF của repo đó trước khi làm.
 - love-language (PWA viết tay đồng bộ người thân): D:\Hộp đồ nghề Claude\love-language. Clone từ https://github.com/nguyensaovecom/love-language nếu thiếu.
 - ai-affiliate-video (app video AI bán hàng TikTok): D:\Hộp đồ nghề Claude\ai-affiliate-video. Clone từ https://github.com/nguyensaovecom/ai-affiliate-video nếu thiếu. Đọc PROJECT_TRACKER.md trước.
+- AI Video Gen (bộ máy video ngắn của Ngô Hữu Hải, bản quyền riêng, không phải repo): D:\AI Video Gen. Chỉ dùng tại chỗ, không chép vào repo.
 - lephunghao-reader (hệ người đọc sách của thầy Lê Phụng Hào): D:\Hộp đồ nghề Claude\lephunghao-reader. Clone từ https://github.com/lephunghaobook/lephunghao-reader nếu thiếu.
 
 ## Skill riêng của Home

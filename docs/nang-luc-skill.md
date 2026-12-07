@@ -47,6 +47,17 @@ Khi sửa một skill, sửa luôn dòng của nó ở đây trong cùng commit.
 | `he-nghien-cuu` | skill-nghien-cuu-ads-giao-dien | Hệ chuyên môn Nghiên cứu của Sao |
 | `he-thiet-ke-giao-dien` | skill-nghien-cuu-ads-giao-dien | Hệ thiết kế giao diện chung cho mọi web và app Sao làm |
 
+## Skill ngoài đã cài (cấp user)
+
+Chi tiết, nguồn, giấy phép, lệnh cài: `plugins/README.md`. Máy mới: chạy `plugins/cai-skill-ngoai.ps1`.
+
+| Skill | Làm được gì | Đi cùng |
+|---|---|---|
+| mattpocock-skills (`/grill-me`, `/grill-with-docs`) | Hỏi kỹ để chốt spec, ADR, glossary | brief-app, kien-truc-he-thong-van-hanh |
+| humanizer | Khử giọng văn AI | Mọi việc viết kịch bản, caption |
+| lemo-opuscar | Phong cách cảnh điện ảnh bằng code | video-shotcraft, phan-he-studio-video |
+| video-shotcraft | Thẻ công thức, cảnh quay, âm hiệu ứng cho Remotion | dung-lai-video-mau, phan-he-studio-video, ai-affiliate-video |
+
 ## Đi cùng thường gặp
 
 | Skill | Hay đi cùng |

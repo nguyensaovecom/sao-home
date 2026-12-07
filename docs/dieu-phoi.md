@@ -7,7 +7,7 @@ Luật chung:
 - Việc dài: chia lát, mỗi lát hoặc vài lát một phiên, nối bằng HANDOFF.md.
 
 ## 1. Build app hoặc hệ thống vận hành
-brief-app → kien-truc-he-thong-van-hanh → build-app-van-hanh → do-luong-hanh-vi.
+brief-app → `/grill-with-docs` (chốt spec) → kien-truc-he-thong-van-hanh → build-app-van-hanh → do-luong-hanh-vi.
 Có giao diện thì thêm he-thiet-ke-giao-dien. Có tích hợp thì thêm ket-noi-mcp-cli-api. Cài repo ngoài thì qua kiem-tra-repo trước. Nặng thì rust-hoa-phan-nang. Gửi khách xem thì dung-demo-app-van-hanh.
 
 ## 2. Thêm phân hệ vào app
@@ -24,6 +24,11 @@ crm-zalo (thiết kế) → zalo-zbs-template (mẫu tin) → cnv-cdp-loyalty (n
 
 ## 6. Video AI
 Làm lại từ video mẫu: dung-lai-video-mau. Phim từ truyện: phim-ngan-tu-truyen. Thay người hoặc vật: ghep-mat-video. Dựng thành phân hệ trong app: phan-he-studio-video + bộ ba lõi.
+Video bán hàng TikTok: làm trong repo ai-affiliate-video theo CLAUDE.md của nó; dựng cảnh bằng video-shotcraft + Remotion, tham khảo phong cách lemo-opuscar; lời qua humanizer trước cổng duyệt kịch bản.
+Video NEC bằng bộ máy AI Video Gen: bo-may-video-growthops, làm tại `D:\AI Video Gen`.
 
 ## 7. Quảng cáo
 he-ads (audit, tracking) + do-luong-hanh-vi (hạ tầng sự kiện). Cần nghiên cứu thị trường trước thì he-nghien-cuu.
+
+## 8. Mọi việc viết lời
+Viết xong kịch bản, caption, bài đăng, email thì qua humanizer (tiếng Anh) hoặc humanizer-vi (tiếng Việt, khi đã có) trước khi đưa Sao duyệt.
