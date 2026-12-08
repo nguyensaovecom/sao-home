@@ -46,3 +46,6 @@ he-ads (audit, tracking) + do-luong-hanh-vi (hạ tầng sự kiện). Cần ngh
 
 ## 8. Lời thoại video
 Mọi lời đọc, voiceover, lời review trong video qua humanizer (tiếng Anh) hoặc humanizer-vi (tiếng Việt, khi đã có) trước khi đưa Sao duyệt. Văn bản không phải lời video thì không bắt buộc.
+
+## 9. Báo cáo, dashboard, Hub
+do-luong-hanh-vi (chỉ số và câu hỏi) → mau-chart-bao-cao (chọn dạng chart, lấy mẫu) → he-thiet-ke-giao-dien (màu của app). Hub Data Hành Vi thì thay he-thiet-ke-giao-dien bằng thiet-ke-apple và lấy y giao diện mebius. Hệ thống khác chỉ dùng thiet-ke-apple khi Sao yêu cầu.
