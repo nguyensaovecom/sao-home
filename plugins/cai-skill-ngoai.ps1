@@ -5,7 +5,8 @@
 $plugins = @(
   @{ market = "mattpocock/skills";        name = "mattpocock-skills@mattpocock" },
   @{ market = "blader/humanizer";         name = "humanizer@humanizer" },
-  @{ market = "lemomo-ai/lemo-opuscar";   name = "lemo-opuscar@lemolab" }
+  @{ market = "lemomo-ai/lemo-opuscar";   name = "lemo-opuscar@lemolab" },
+  @{ market = "bradautomates/claude-video"; name = "watch@claude-video" }
 )
 $skills = @(
   "Vincentwei1021/video-shotcraft"

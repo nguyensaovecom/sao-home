@@ -53,10 +53,11 @@ Chi tiết, nguồn, giấy phép, lệnh cài: `plugins/README.md`. Máy mới:
 
 | Skill | Làm được gì | Đi cùng |
 |---|---|---|
-| mattpocock-skills (`/grill-me`, `/grill-with-docs`) | Hỏi kỹ để chốt spec, ADR, glossary | brief-app, kien-truc-he-thong-van-hanh |
-| humanizer | Khử giọng văn AI | Mọi việc viết kịch bản, caption |
-| lemo-opuscar | Phong cách cảnh điện ảnh bằng code | video-shotcraft, phan-he-studio-video |
-| video-shotcraft | Thẻ công thức, cảnh quay, âm hiệu ứng cho Remotion | dung-lai-video-mau, phan-he-studio-video, ai-affiliate-video |
+| mattpocock-skills (`/grill-me`, `/grill-with-docs`) | Hỏi rõ logic trước khi build. Bắt buộc trước mọi lần build | brief-app, kien-truc-he-thong-van-hanh |
+| watch (`/watch`) | Đọc và hiểu video mẫu để bắt chước | dung-lai-video-mau, ai-affiliate-video (flow decode key win) |
+| humanizer | Lời thoại video nghe như người thật | Bước kịch bản của mọi chuỗi video |
+| lemo-opuscar | Dựng phân cảnh, chuyển cảnh mượt | video-shotcraft, phan-he-studio-video |
+| video-shotcraft | Thẻ công thức cảnh quay, âm hiệu ứng cho Remotion | lemo-opuscar, dung-lai-video-mau |
 
 ## Đi cùng thường gặp
 

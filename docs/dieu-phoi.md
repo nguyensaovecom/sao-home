@@ -7,11 +7,11 @@ Luật chung:
 - Việc dài: chia lát, mỗi lát hoặc vài lát một phiên, nối bằng HANDOFF.md.
 
 ## 1. Build app hoặc hệ thống vận hành
-brief-app → `/grill-with-docs` (chốt spec) → kien-truc-he-thong-van-hanh → build-app-van-hanh → do-luong-hanh-vi.
+brief-app → `/grill-with-docs` (bắt buộc: hỏi rõ logic, chưa xong thì chưa code) → kien-truc-he-thong-van-hanh → build-app-van-hanh → do-luong-hanh-vi.
 Có giao diện thì thêm he-thiet-ke-giao-dien. Có tích hợp thì thêm ket-noi-mcp-cli-api. Cài repo ngoài thì qua kiem-tra-repo trước. Nặng thì rust-hoa-phan-nang. Gửi khách xem thì dung-demo-app-van-hanh.
 
 ## 2. Thêm phân hệ vào app
-Skill phân hệ tương ứng (phan-he-*, tu-host-phan-he, chung-cat-nang-luc) + bộ ba lõi. Phân hệ quyết định nghiệp vụ, bộ ba lõi quyết định kiến trúc, code, đo lường.
+`/grill-with-docs` trước, như chuỗi 1. Skill phân hệ tương ứng (phan-he-*, tu-host-phan-he, chung-cat-nang-luc) + bộ ba lõi. Phân hệ quyết định nghiệp vụ, bộ ba lõi quyết định kiến trúc, code, đo lường.
 
 ## 3. Web Haravan
 haravan-theme-cli-v2 điều phối; gọi haravan-web-ban-hang cho dữ liệu, giỏ, checkout; haravan-sales-kit cho khối bán hàng; he-thiet-ke-giao-dien cho giao diện. Kiến thức Haravan ở `skill-haravan/kien-thuc/`.
@@ -23,12 +23,26 @@ phan-tich-doanh-nghiep → phuong-an-ban-hang → growthops-deal-desk → growth
 crm-zalo (thiết kế) → zalo-zbs-template (mẫu tin) → cnv-cdp-loyalty (nếu chạy trên CNV) → build-app-van-hanh (nếu tự xây).
 
 ## 6. Video AI
-Làm lại từ video mẫu: dung-lai-video-mau. Phim từ truyện: phim-ngan-tu-truyen. Thay người hoặc vật: ghep-mat-video. Dựng thành phân hệ trong app: phan-he-studio-video + bộ ba lõi.
-Video bán hàng TikTok: làm trong repo ai-affiliate-video theo CLAUDE.md của nó; dựng cảnh bằng video-shotcraft + Remotion, tham khảo phong cách lemo-opuscar; lời qua humanizer trước cổng duyệt kịch bản.
-Video NEC bằng bộ máy AI Video Gen: bo-may-video-growthops, làm tại `D:\AI Video Gen`.
+
+Chuỗi chuẩn, mỗi bước một vai:
+
+| Bước | Việc | Dùng |
+|---|---|---|
+| 1. Đọc mẫu | Hiểu video mẫu: cảnh, nhịp, lời, hook | `/watch` |
+| 2. Bóc công thức | Tách shot, nhịp, key win thành công thức | dung-lai-video-mau (video bất kỳ), flow decode key win (video bán hàng TikTok, repo ai-affiliate-video) |
+| 3. Kịch bản | Viết lời theo công thức, lời mới, thương hiệu của mình | skill của dự án; phim từ truyện thì phim-ngan-tu-truyen |
+| 4. Giọng | Lời thoại qua humanizer rồi mới tới cổng duyệt kịch bản, sau đó tạo giọng | humanizer (humanizer-vi khi có) |
+| 5. Dựng | Phân cảnh, chuyển cảnh mượt | lemo-opuscar + video-shotcraft, render Remotion |
+| 6. Kiểm | Xem lại video thành phẩm so với mẫu trước cổng duyệt đăng | `/watch` |
+
+Không có video mẫu: bỏ bước 1 và 2, bắt đầu từ brief.
+Thay người hoặc vật trong video: ghep-mat-video, chen vào sau bước 5.
+Dựng thành phân hệ trong app: phan-he-studio-video + bộ ba lõi, theo chuỗi 2.
+Video NEC bằng bộ máy AI Video Gen: bo-may-video-growthops, làm tại `D:\AI Video Gen`; được dùng `/watch` đọc mẫu, không chép mã hay mẫu biểu của bộ máy.
+Không dùng lại hình, nhạc, lời của video mẫu; chỉ học cấu trúc.
 
 ## 7. Quảng cáo
 he-ads (audit, tracking) + do-luong-hanh-vi (hạ tầng sự kiện). Cần nghiên cứu thị trường trước thì he-nghien-cuu.
 
-## 8. Mọi việc viết lời
-Viết xong kịch bản, caption, bài đăng, email thì qua humanizer (tiếng Anh) hoặc humanizer-vi (tiếng Việt, khi đã có) trước khi đưa Sao duyệt.
+## 8. Lời thoại video
+Mọi lời đọc, voiceover, lời review trong video qua humanizer (tiếng Anh) hoặc humanizer-vi (tiếng Việt, khi đã có) trước khi đưa Sao duyệt. Văn bản không phải lời video thì không bắt buộc.
