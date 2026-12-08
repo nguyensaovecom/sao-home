@@ -46,6 +46,8 @@ Khi sửa một skill, sửa luôn dòng của nó ở đây trong cùng commit.
 | `he-ads` | skill-nghien-cuu-ads-giao-dien | Hệ chuyên môn Ads của Sao |
 | `he-nghien-cuu` | skill-nghien-cuu-ads-giao-dien | Hệ chuyên môn Nghiên cứu của Sao |
 | `he-thiet-ke-giao-dien` | skill-nghien-cuu-ads-giao-dien | Hệ thiết kế giao diện chung cho mọi web và app Sao làm |
+| `thiet-ke-apple` | skill-apple-design | Thiết kế và soát giao diện theo Apple HIG. Chỉ dùng khi Sao yêu cầu hoặc hệ thống đã chỉ định (Hub) |
+| `mau-chart-bao-cao` | skill-mau-chart-bao-cao | Mẫu chart cho báo cáo và dashboard: 10 chart MIT của mebius.design, danh mục 62 dạng, cách chọn chart theo câu hỏi |
 
 ## Skill ngoài đã cài (cấp user)
 

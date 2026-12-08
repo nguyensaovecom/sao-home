@@ -53,3 +53,5 @@ Không nơi nào chứa bản chép nguyên văn của người khác. Giấy ph
 | eternityspring/shuohao-skills | 8af10e0 | 22/11/2026 | Xanh | Video AI | Quy trình truyện thành phim ngắn 7 bước, cổng kiểm bằng code | video-ai/01 |
 | nexu-io/openmotion | aefe22e | 22/11/2026 | Vàng | Video AI | Đảo ngược video mẫu, Motion.md, video viết bằng HTML; tắt telemetry | video-ai/02 |
 | d3voz/openjutsu | 7fe118b | 22/11/2026 | Vàng | Video AI | Thay người, đổi vật thể trên máy; luật đồng ý bắt buộc | video-ai/03 |
+| dickwu/apple-design-skill | f3379ac | 08/12/2026 | Xanh | Thiết kế giao diện | Theo yêu cầu riêng của Sao: chép nguyên bản (MIT) vào skill-apple-design, gồm 123 trang HIG của Apple chỉ để tham khảo nội bộ; thêm SKILL.md tiếng Việt | skill-apple-design |
+| mebius.design charts | 08/12/2026 | 08/12/2026 | Vàng | Thiết kế giao diện | 10 chart MIT và thành phần đi kèm (giữ LICENSE); 52 chart còn lại chỉ ghi danh mục vì giấy phép cấm chia sẻ, đổi tên, làm template | skill-mau-chart-bao-cao |
