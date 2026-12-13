@@ -6,6 +6,9 @@ Luật chung:
 - Hai skill nói khác nhau: skill chuyên sâu hơn cho việc đang làm thắng, rồi báo Sao chỗ vênh để sửa skill.
 - Việc dài: chia lát, mỗi lát hoặc vài lát một phiên, nối bằng HANDOFF.md.
 
+## Luật bộ ba lõi
+`kien-truc-he-thong-van-hanh`, `build-app-van-hanh`, `do-luong-hanh-vi` luôn đi cùng nhau: gọi một skill thì đọc `SKILL.md` của cả ba ngay từ đầu. `references/` của từng skill chỉ mở khi tới đúng mục. Mọi `phan-he-*`, `tu-host-phan-he`, `chung-cat-nang-luc` cũng kéo theo cả bộ ba.
+
 ## 1. Build app hoặc hệ thống vận hành
 brief-app → `/grill-with-docs` (bắt buộc: hỏi rõ logic, chưa xong thì chưa code) → kien-truc-he-thong-van-hanh → build-app-van-hanh → do-luong-hanh-vi.
 Có giao diện thì thêm he-thiet-ke-giao-dien. Có tích hợp thì thêm ket-noi-mcp-cli-api. Cài repo ngoài thì qua kiem-tra-repo trước. Nặng thì rust-hoa-phan-nang. Gửi khách xem thì dung-demo-app-van-hanh.
