@@ -53,3 +53,28 @@ Không nơi nào chứa bản chép nguyên văn của người khác. Giấy ph
 | eternityspring/shuohao-skills | 8af10e0 | 22/11/2026 | Xanh | Video AI | Quy trình truyện thành phim ngắn 7 bước, cổng kiểm bằng code | video-ai/01 |
 | nexu-io/openmotion | aefe22e | 22/11/2026 | Vàng | Video AI | Đảo ngược video mẫu, Motion.md, video viết bằng HTML; tắt telemetry | video-ai/02 |
 | d3voz/openjutsu | 7fe118b | 22/11/2026 | Vàng | Video AI | Thay người, đổi vật thể trên máy; luật đồng ý bắt buộc | video-ai/03 |
+| cloudflare/security-audit-skill | 8304034 | 16/12/2026 | Vàng | Build app (bảo mật) | Skill audit bảo mật theo bề mặt; cài cấp user làm cố vấn + đao phủ cho `bao-mat-stress-test` | skill-van-hanh-loi/06 |
+| SnailSploit/claude-red | 6196ba7 | 16/12/2026 | Đỏ (nhận có kiểm soát) | Build app (bảo mật) | 78 skill phương pháp red-team cho kiểm thử có ủy quyền; chỉ lấy phương pháp, không chép payload vào sản phẩm | skill-van-hanh-loi/06 |
+| vxcontrol/pentagi | bfe9bf1 | 16/12/2026 | Đỏ, chưa cài | Build app (tự host) | Nền tảng pentest tự host (Go+React+Docker, ~156MB), không phải skill. Để dành cho `tu-host-phan-he` khi cần hệ pentest tự động | — |
+| QwinkleTee/fastsh | 79660f3 | 16/12/2026 | Đỏ (phần lớn từ test), đã đánh giá, chưa cài | Build app (công cụ agent) | Shell/CLI Rust cho agent; xem mục đánh giá bên dưới | — |
+
+## Đánh giá fastsh (QwinkleTee/fastsh) — có giúp agent chạy tốt hơn không
+
+**Kết luận: Có, trên máy Windows của Sao — nên thử, không cài vào phiên cloud (Linux).**
+
+fastsh là một binary Rust standalone **chỉ chạy trên Windows 10/11** (`x86_64-pc-windows-msvc`), làm một MCP server 3 tool cho agent. Nó giải quyết đúng hai thứ làm agent chậm trên Windows:
+
+1. Mỗi lần gọi tool, agent mở một shell PowerShell/Git Bash mới (~150ms+ mỗi lệnh, cộng Windows Defender quét). fastsh giữ một tiến trình chạy sẵn, 59 built-in (`rg`, `fd`, `jq`, `sed`, `awk`...) chạy trong tiến trình, có cache RAM 64MB.
+2. Lệnh xong nhưng tiến trình con để hở stdout/stderr khiến agent treo chờ tới timeout 25–60s. fastsh đóng handle sau 150ms, hết treo.
+
+Số đo của repo (Windows 11, cùng workload): Claude Code CLI `39.1s → 21.3s` wall time, tool exec `25.2s → 0.75s`, **-48% chi phí API**; Antigravity `61.5s → 20.9s`. `run_batch` gộp 10–15 lệnh độc lập trong một call, bớt vòng lặp LLM.
+
+**Vì sao quét ra Đỏ mà vẫn nhận được:** phần lớn finding là **test case của chính nó** — `powershell -EncodedCommand AAAA`, `http://127.0.0.1`, `http://169.254.169.254` trong `src/web.rs`, `src/metrics.rs`, `src/session.rs` là các bài test SSRF guard và parser của repo, không phải mã độc chạy khi cài. Repo MIT, có `SECURITY.md` với threat model, `--root` fence, SSRF guard, binary verify SHA-256.
+
+**Điểm cần lưu ý trước khi cài (trên máy Sao):**
+- `fastsh install` **patch config MCP của client và thêm `PreToolUse` hook** (có tạo `.fastsh.bak`, gỡ bằng `fastsh uninstall`). Chạy `--dry-run` trước để xem nó đổi gì.
+- Chạy `fastsh doctor` sau cài để kiểm; verify SHA-256 bản release trước khi chạy exe.
+- `fastsh update` chỉ chạy khi gọi tay, không tự cập nhật — đúng luật tắt tự-update của Sao.
+- Không dùng cho phiên Claude Code chạy trên cloud (Linux); đây là công cụ tăng tốc riêng cho máy Windows của Sao.
+
+Chưa cài trong phiên này vì phiên chạy trên Linux. Khi Sao muốn, cài trên máy Windows theo các bước trên; nếu quyết cài chính thức thì thêm một dòng vào bảng trên và vào `plugins/README.md`.
