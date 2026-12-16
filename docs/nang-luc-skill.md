@@ -7,7 +7,9 @@ Khi sửa một skill, sửa luôn dòng của nó ở đây trong cùng commit.
 
 | Skill | Repo | Làm được gì |
 |---|---|---|
+| `sao-home` | sao-home | Hộp đồ nghề: cửa vào dẫn Claude tới đúng hệ skill khi Sao chưa nói rõ dùng skill nào |
 | `thiet-ke-cv` | sao-home | Thiết kế CV ứng tuyển cho Sao theo từng JD |
+| `bao-mat-stress-test` | skill-van-hanh-loi | Skill lõi. Bảo mật và stress test: cố vấn ở đầu (17 lằn ranh, dựng bộ test trước build), đao phủ ở cuối (chạy lại test, quét lỗ hổng, định hướng fix toàn diện) |
 | `archify` | skill-van-hanh-loi | Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/ |
 | `brief-app` | skill-van-hanh-loi | Cửa vào để Sao giao một dự án app, web, CRM, dashboard, bot, automation hoặc hệ agent cho Claude bằng một brief đầy đủ. |
 | `build-app-van-hanh` | skill-van-hanh-loi | Năng lực build app và hệ thống vận hành từ Build Brief tới chạy thật cho Sao. |
@@ -58,13 +60,15 @@ Chi tiết, nguồn, giấy phép, lệnh cài: `plugins/README.md`. Máy mới:
 | humanizer | Lời thoại video nghe như người thật | Bước kịch bản của mọi chuỗi video |
 | lemo-opuscar | Dựng phân cảnh, chuyển cảnh mượt | video-shotcraft, phan-he-studio-video |
 | video-shotcraft | Thẻ công thức cảnh quay, âm hiệu ứng cho Remotion | lemo-opuscar, dung-lai-video-mau |
+| security-audit-skill | Audit bảo mật theo bề mặt (Cloudflare, MIT). Cố vấn + đao phủ bảo mật | bao-mat-stress-test |
+| claude-red | Thư viện phương pháp red-team cho kiểm thử có ủy quyền (Đỏ, dual-use). Chỉ phương pháp, không chép payload | bao-mat-stress-test |
 
 ## Đi cùng thường gặp
 
 | Skill | Hay đi cùng |
 |---|---|
-| Bộ ba lõi: kien-truc-he-thong-van-hanh, build-app-van-hanh, do-luong-hanh-vi | Nhau; thêm he-thiet-ke-giao-dien, ket-noi-mcp-cli-api |
-| Mọi `phan-he-*`, tu-host-phan-he, chung-cat-nang-luc | Bộ ba lõi |
+| Bộ 5 skill lõi: kien-truc-he-thong-van-hanh, build-app-van-hanh, he-thiet-ke-giao-dien, do-luong-hanh-vi (Hubdata), bao-mat-stress-test | Nhau; thêm ket-noi-mcp-cli-api khi có tích hợp |
+| Mọi `phan-he-*`, tu-host-phan-he, chung-cat-nang-luc | Bộ 5 skill lõi |
 | haravan-theme-cli-v2 | haravan-web-ban-hang, haravan-sales-kit, he-thiet-ke-giao-dien |
 | phan-tich-doanh-nghiep | phuong-an-ban-hang (bước 2), growthops-deal-desk |
 | crm-zalo | zalo-zbs-template, cnv-cdp-loyalty, build-app-van-hanh |
@@ -84,6 +88,7 @@ Chi tiết, nguồn, giấy phép, lệnh cài: `plugins/README.md`. Máy mới:
 | `03-trang-huong-dan-va-so-do-quy-trinh.md` | skill-van-hanh-loi |
 | `04-thuat-toan-va-kien-truc-scale.md` | skill-van-hanh-loi |
 | `05-rust-hoa-phan-nang.md` | skill-van-hanh-loi |
+| `06-bao-mat-va-stress-test.md` | skill-van-hanh-loi |
 | `04-phan-he-quan-ly-du-an.md` | skill-phan-he |
 | `06-phan-he-gia-su-socratic.md` | skill-phan-he |
 | `07-phan-he-tai-chinh.md` | skill-phan-he |
