@@ -57,6 +57,7 @@ Không nơi nào chứa bản chép nguyên văn của người khác. Giấy ph
 | SnailSploit/claude-red | 6196ba7 | 16/12/2026 | Đỏ (nhận có kiểm soát) | Build app (bảo mật) | 78 skill phương pháp red-team cho kiểm thử có ủy quyền; chỉ lấy phương pháp, không chép payload vào sản phẩm | skill-van-hanh-loi/06 |
 | vxcontrol/pentagi | bfe9bf1 | 16/12/2026 | Đỏ, chưa cài | Build app (tự host) | Nền tảng pentest tự host (Go+React+Docker, ~156MB), không phải skill. Để dành cho `tu-host-phan-he` khi cần hệ pentest tự động | — |
 | QwinkleTee/fastsh | 79660f3 | 16/12/2026 | Đỏ (phần lớn từ test), đã đánh giá, chưa cài | Build app (công cụ agent) | Shell/CLI Rust cho agent; xem mục đánh giá bên dưới | — |
+| ibelick/skills (chỉ `extract-taste`) | 301548b | 29/12/2026 | Xanh | Thiết kế giao diện | Chiết gu từ web, ảnh, video mẫu bằng số đo thật rồi quy về DESIGN.md; bộ đo đã vá lỗi ghi nhầm màu hover | thiet-ke-giao-dien/01 |
 
 ## Đánh giá fastsh (QwinkleTee/fastsh) — có giúp agent chạy tốt hơn không
 

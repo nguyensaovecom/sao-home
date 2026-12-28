@@ -47,7 +47,7 @@ Khi sửa một skill, sửa luôn dòng của nó ở đây trong cùng commit.
 | `phim-ngan-tu-truyen` | skill-video | Chuyển truyện hoặc câu chuyện tự viết thành phim ngắn AI nhiều tập qua 7 bước có cổng kiểm bằng code |
 | `he-ads` | skill-nghien-cuu-ads-giao-dien | Hệ chuyên môn Ads của Sao |
 | `he-nghien-cuu` | skill-nghien-cuu-ads-giao-dien | Hệ chuyên môn Nghiên cứu của Sao |
-| `he-thiet-ke-giao-dien` | skill-nghien-cuu-ads-giao-dien | Hệ thiết kế giao diện chung cho mọi web và app Sao làm |
+| `he-thiet-ke-giao-dien` | skill-nghien-cuu-ads-giao-dien | Hệ thiết kế giao diện chung cho mọi web và app Sao làm: DESIGN.md, nghiên cứu UI/UX, chuyển động, chiết gu từ web, ảnh, video mẫu |
 
 ## Skill ngoài đã cài (cấp user)
 
